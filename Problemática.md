@@ -1,0 +1,1 @@
+En los grados de 6to a 11 de la institución educativa Fe y alegría Aures se encuentran muchos jóvenes con problemas que normalmente nos invaden a los adolescentes , como depresión , ansiedad , baja autoestima y demás a pesar de qué en la institución se podría decir que se cuenta con cierto apoyo, muchos jóvenes deciden guardarse sus problemas por vergüenza o miedo de hablar.  

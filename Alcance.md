@@ -1,2 +1,3 @@
-Tiene como objetivo alcanzar primero que todo a los jóvenes de la institución que necesitan un escape , una salida a sus problemas.
-En un futuro se espera expandirse a más jóvenes de la ciudad.
+Tiene como objetivo ofrecer a la comunidad educativa un "Escape" , este lugar (esta app) tiene como alcance llevarle a los usuarios el seguimiento de sus emociones , ayudarles a identificarlas con más claridad y a poder de cierta manera lidiar con ellas.
+
+Ofrece recomendaciones de música, libros , películas, series , hobbies que el usuario puede aplicar en su vida cotidiana , consejos , test que pueden servir de entretenimiento , mensajes diarios de motivación y lo más importante de esta app  es que cuenta con el foro abierto que se emplea como un espacio de desahogo donde los usuarios se podrán expresar libre y anónimamente y quién sabe , conectar con alguien más.  
